@@ -783,7 +783,7 @@
         {
             "id": "AVAIL-09",
             "topic": "uk-ai-agent-availability",
-            "claim": "Grok Bot (this site uses it for research) (SpaceXSI) in the UK: Available. Tagging @bot on X isn't available for UK or EU accounts yet. Checked 26 Oct 2026.",
+            "claim": "Grok Bot (SpaceXSI) in the UK: Available. Tagging @bot on X isn't available for UK or EU accounts yet. Checked 26 Oct 2026.",
             "value": "Available",
             "date_checked": "26 Oct 2026",
             "canonical_url": "https://aiagents.org.uk/grok-bot/",
