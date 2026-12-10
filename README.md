@@ -4,13 +4,15 @@ The data behind the trackers on [AI Agents UK](https://aiagents.org.uk/), an ind
 
 | File | What it holds | Rows | Checked | Source page |
 |---|---|---|---|---|
-| `data/uk-ai-prices.csv` / `.json` | UK monthly prices for 33 AI plans (assistants, coding tools, automation, meeting and image tools) plus 24 plans from Chinese providers: price in pounds, the price as published, VAT note, vendor source and date checked | 57 | 8 to 9 December 2026 | [UK AI price tracker](https://aiagents.org.uk/uk-ai-price-tracker/) |
-| `data/uk-ai-agent-availability.csv` / `.json` | Which AI agents work in the UK, which are limited and which are not here yet, with the UK catch | 25 | to 3 December 2026 | [AI agents UK availability](https://aiagents.org.uk/ai-agents-uk-availability/) |
+| `data/uk-ai-prices.csv` / `.json` | UK monthly prices for 33 AI plans (assistants, coding tools, automation, meeting and image tools) plus 24 plans from Chinese providers: price in pounds, the price as published, VAT note, vendor source and date checked | 57 | 18 November to 8 December 2026 (38 rows on 2 December) | [UK AI price tracker](https://aiagents.org.uk/uk-ai-price-tracker/) |
+| `data/uk-ai-agent-availability.csv` / `.json` | Which AI agents work in the UK, which are limited and which are not here yet, with the UK catch | 25 | 16 October to 3 December 2026 | [AI agents UK availability](https://aiagents.org.uk/ai-agents-uk-availability/) |
 | `data/uk-ai-facts.json` | 93 quotable facts, one sentence each, from the two datasets above plus the [UK AI adoption statistics](https://aiagents.org.uk/uk-ai-adoption-statistics/) and [what UK adults use AI for](https://aiagents.org.uk/what-uk-adults-use-ai-for/) pages, each with its source and date | 93 | 9 December 2026 | [UK AI data](https://aiagents.org.uk/open-data/) |
 | `data/uk-ai-cheapest-routes.csv` / `.json` | The cheapest paid route to each main assistant in the UK | 6 | 21 November 2026, **out of date**: use the price tracker for current figures | [UK AI price tracker](https://aiagents.org.uk/uk-ai-price-tracker/) |
 | `data/local-llm-mac-fit.csv` / `.json` | Which local models fit a Mac with 8 to 128 GB of memory | 40 | 21 November 2026 | Now kept by [Local AI Scout](https://localaiscout.com/can-i-run-it/) |
 
 Last updated: 10 December 2026.
+
+The prices and availability files are also archived on [Zenodo](https://doi.org/10.5281/zenodo.25063344) (DOI 10.5281/zenodo.25063344), [Hugging Face](https://huggingface.co/datasets/annievane/uk-ai-prices) and [Kaggle](https://www.kaggle.com/datasets/annievane/uk-ai-prices-and-ai-agent-availability).
 
 ## How the data is made
 
@@ -23,4 +25,4 @@ Prices and availability change often. Check the vendor before you buy. Spotted s
 
 See [TERMS.md](TERMS.md). In short: quote it, cite it and chart it freely with a link back to the source page; don't republish the whole dataset or sell it. This data is not under an open licence.
 
-Cite as: Vane, A. (2026). UK AI prices and AI agent availability. AI Agents UK. https://aiagents.org.uk/open-data/
+Cite as: Vane, A. (2026). UK AI prices and AI agent availability (December 2026). Zenodo. https://doi.org/10.5281/zenodo.25063344
