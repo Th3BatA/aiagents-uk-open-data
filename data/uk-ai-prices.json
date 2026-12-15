@@ -2,7 +2,7 @@
     "dataset": "uk-ai-prices",
     "publisher": "AI Agents UK (aiagents.org.uk)",
     "page": "https://aiagents.org.uk/uk-ai-price-tracker/",
-    "file_updated": "2026-12-09",
+    "file_updated": "2026-12-15",
     "rows": [
         {
             "figure_id": "PRICE-CHATGPT-GO",
@@ -183,13 +183,13 @@
         {
             "figure_id": "PRICE-GROK-X-SUBSCRIPTION-PREMIUM",
             "label": "Grok (SpaceXSI) X Subscription Premium",
-            "value": "23.1",
-            "unit": "GBP/month approx, converted from USD at 0.77",
+            "value": "26",
+            "unit": "GBP/month",
             "vat_note": "ex VAT",
-            "date_checked": "2 December 2026",
-            "source_url": "https://grok.com/pricing",
-            "price_as_published": "$30 (about £23.10)",
-            "price_basis": "USD x0.77"
+            "date_checked": "13 December 2026",
+            "source_url": "https://grok.com/plans",
+            "price_as_published": "£26 (£260 a year)",
+            "price_basis": "UK price"
         },
         {
             "figure_id": "PRICE-PERPLEXITY-PRO",
@@ -205,24 +205,24 @@
         {
             "figure_id": "PRICE-CURSOR-PLUS",
             "label": "Grok Build (formerly Cursor) Plus",
-            "value": "6.16",
-            "unit": "GBP/month approx, converted from USD at 0.77",
+            "value": "7",
+            "unit": "GBP/month",
             "vat_note": "ex VAT",
-            "date_checked": "2 December 2026",
-            "source_url": "https://grok.com/pricing",
-            "price_as_published": "$8 (about £6.16)",
-            "price_basis": "USD x0.77"
+            "date_checked": "13 December 2026",
+            "source_url": "https://grok.com/plans",
+            "price_as_published": "£7 (£70 a year)",
+            "price_basis": "UK price"
         },
         {
             "figure_id": "PRICE-CURSOR-PREMIUM",
             "label": "Grok Build (formerly Cursor) Premium",
-            "value": "23.1",
-            "unit": "GBP/month approx, converted from USD at 0.77",
+            "value": "26",
+            "unit": "GBP/month",
             "vat_note": "ex VAT",
-            "date_checked": "2 December 2026",
-            "source_url": "https://grok.com/pricing",
-            "price_as_published": "$30 (about £23.10)",
-            "price_basis": "USD x0.77"
+            "date_checked": "13 December 2026",
+            "source_url": "https://grok.com/plans",
+            "price_as_published": "£26 (£260 a year)",
+            "price_basis": "UK price"
         },
         {
             "figure_id": "PRICE-GITHUB-COPILOT-PRO",
