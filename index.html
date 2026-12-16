@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK AI Subscription Cost Calculator: Monthly and Yearly Totals</title>
+<meta name="description" content="Tick the AI plans you pay for and see what they cost a month and a year in pounds, with VAT handled. Runs in your browser on dated, sourced prices.">
+<link rel="canonical" href="https://th3bata.github.io/aiagents-uk-open-data/">
+<style>
+:root{--ink:#14161c;--muted:#565b68;--paper:#f4f0e4;--card:#fff;--line:#d9d3c2;--blue:#1f3fae;--soft:#e6ebfb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:960px;margin:0 auto;padding:40px 20px 120px}
+h1{font-size:clamp(1.8rem,5vw,2.7rem);line-height:1.12;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.35rem;margin:44px 0 10px}
+p{max-width:68ch;margin:0 0 14px}
+a{color:var(--blue)}
+.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:26px 0 12px}
+input[type=search]{flex:1 1 240px;min-width:0;font:inherit;padding:11px 14px;border:1px solid var(--muted);border-radius:10px;background:var(--card);color:var(--ink)}
+label.vat{display:flex;gap:9px;align-items:center;min-height:44px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue);flex:none}
+ul.plans{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+ul.plans li+li{border-top:1px solid var(--line)}
+ul.plans li.on{background:var(--soft)}
+ul.plans label{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:11px 16px 2px;cursor:pointer}
+.name{font-weight:600}
+.meta{display:block;padding:0 16px 11px 52px;color:var(--muted);font-size:.86rem}
+.price{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.total{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;padding:14px 20px}
+.total div{max-width:920px;margin:0 auto;display:flex;flex-wrap:wrap;gap:4px 26px;align-items:baseline}
+.total strong{font-size:1.35rem;font-variant-numeric:tabular-nums}
+.total small{color:#c9cdd8}
+pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font-size:.88rem}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>What do your AI subscriptions cost a year?</h1>
+<p>Tick the plans you pay for. The bar at the bottom adds up the month and the year in pounds. Nothing you tick leaves your browser.</p>
+<div class="controls">
+<input type="search" id="q" placeholder="Search plans, for example Claude" aria-label="Search plans">
+<label class="vat"><input type="checkbox" id="vat"> Add 20% VAT to prices quoted before VAT</label>
+</div>
+<ul class="plans" id="plans"><li><label><span></span><span>Loading prices…</span></label></li></ul>
+
+<h2>How the sums work</h2>
+<p>The yearly figure is the monthly price times 12, and a seat price counts one seat. Some companies charge less if you pay for a year up front, so your real total may be lower. A few plans, such as Microsoft 365 Copilot Business, are only billed by the year. Where a company publishes only dollars, the price is converted at 77p to the dollar and marked “approx”.</p>
+<p>Each row shows the date its price was checked and links to the company's own page. Prices change, so check there before you buy. The <a href="https://aiagents.org.uk/uk-ai-price-tracker/">UK AI price tracker</a> has the yearly deals, VAT notes and change log, and the <a href="https://aiagents.org.uk/vat-on-ai-subscriptions-uk/">VAT guide</a> explains when a business can claim the tax back.</p>
+
+<h2>Use the data yourself</h2>
+<p>This page reads one CSV file, which you can load too:</p>
+<pre><code>import pandas as pd
+
+url = "https://raw.githubusercontent.com/Th3BatA/aiagents-uk-open-data/main/data/uk-ai-prices.csv"
+prices = pd.read_csv(url)
+prices["value"] = pd.to_numeric(prices["value"], errors="coerce")
+monthly = prices[prices["unit"].str.startswith("GBP") &amp; (prices["value"] &gt; 0)]
+print(monthly.sort_values("value")[["label", "value", "vat_note"]].head(10))</code></pre>
+<p>The files, columns and terms are in the <a href="https://github.com/Th3BatA/aiagents-uk-open-data">GitHub repository</a>. Please credit and link to <a href="https://aiagents.org.uk/open-data/">AI Agents UK</a> if you quote a figure. By Annie Vane.</p>
+</main>
+<div class="total" role="status" aria-live="polite"><div><span><strong id="m">£0.00</strong> a month</span><span><strong id="y">£0.00</strong> a year</span><small id="n">No plans ticked</small></div></div>
+<script>
+function parse(t){const R=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);R.push(r);r=[];f=''}else if(c!=='\r')f+=c}if(f||r.length){r.push(f);R.push(r)}const h=R.shift();return R.filter(x=>x.length===h.length).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])))}
+const $=i=>document.getElementById(i),gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}),on=new Set();let D=[];
+const exVat=d=>/^(ex VAT|Excludes tax)/.test(d.vat_note);
+const price=d=>Math.round(+d.value*(exVat(d)&&$('vat').checked?1.2:1)*100)/100;
+function vatText(d){if(exVat(d))return $('vat').checked?'20% VAT added':'before VAT';return /^inc/.test(d.vat_note)?'VAT included':'VAT not stated'}
+function total(){let m=0;D.forEach(d=>{if(on.has(d.figure_id))m+=price(d)});m=Math.round(m*100)/100;$('m').textContent=gbp(m);$('y').textContent=gbp(m*12);$('n').textContent=on.size?on.size+(on.size===1?' plan':' plans')+' ticked':'No plans ticked'}
+function draw(){const q=$('q').value.trim().toLowerCase(),u=$('plans');u.textContent='';const L=D.filter(d=>d.label.toLowerCase().includes(q));
+if(!L.length){const li=document.createElement('li');li.style.padding='14px 16px';li.textContent='No plan matches that search.';u.append(li)}
+L.forEach(d=>{const li=document.createElement('li'),l=document.createElement('label'),c=document.createElement('input'),n=document.createElement('span'),p=document.createElement('span'),m=document.createElement('span'),a=document.createElement('a');
+c.type='checkbox';c.checked=on.has(d.figure_id);li.className=c.checked?'on':'';c.onchange=()=>{c.checked?on.add(d.figure_id):on.delete(d.figure_id);li.className=c.checked?'on':'';total()};
+n.className='name';n.textContent=d.label;p.className='price';p.textContent=gbp(price(d))+(/seat|a user/.test(d.unit+d.price_as_published)?' a seat':'');m.className='meta';
+m.append(vatText(d)+(/approx/.test(d.unit)?', approx from dollars':'')+', checked '+d.date_checked+'. ');a.href=d.source_url;a.rel='nofollow noopener';a.target='_blank';a.textContent='Company page';a.setAttribute('aria-label',d.label+' company page');m.append(a);
+l.append(c,n,p);li.append(l,m);u.append(li)});total()}
+fetch('data/uk-ai-prices.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{D=parse(t).filter(d=>d.unit.startsWith('GBP')&&+d.value>0&&!/^Claude Code Included|^Grok Build \(formerly Cursor\) Premium/.test(d.label));draw()}).catch(()=>{$('plans').innerHTML='<li style="padding:14px 16px">The prices did not load. Refresh the page, or open the <a href="https://aiagents.org.uk/uk-ai-price-tracker/">price tracker</a>.</li>'});
+$('q').oninput=draw;$('vat').onchange=draw;
+</script>
+</body>
+</html>
