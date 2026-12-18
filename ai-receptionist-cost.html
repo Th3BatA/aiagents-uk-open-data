@@ -23,7 +23,7 @@ tr.best td{background:#eef2ff}.note{color:var(--muted);font-size:.85rem}a{color:
 <body>
 <main>
 <h1>UK AI receptionist cost calculator</h1>
-<p class="lead">Type in your calls a month and see what each UK AI receptionist would cost, from the providers' own published prices (checked 17 December 2026). For the full comparison of 15 services, see <a href="https://aiagents.org.uk/ai-receptionist-uk/">the AI receptionist UK guide on AI Agents UK</a>.</p>
+<p class="lead">Type in your calls a month and see what each UK AI receptionist would cost, from the providers' own published prices (checked 17 December 2026; AiRingDesk 18 December 2026). For the full comparison of 15 services, see <a href="https://aiagents.org.uk/ai-receptionist-uk/">the AI receptionist UK guide on AI Agents UK</a>.</p>
 
 <div class="card">
  <div class="row">
@@ -73,7 +73,10 @@ const P=[
  ["Team-Connect","Pro",79.99,"minutes",250,null,true,"ns","AI minutes; booking plan not stated"],
  ["Team-Connect","Enterprise",199.99,"minutes",750,null,true,"ns","AI minutes; booking plan not stated"],
  ["ARROW","Starter",99,"minutes",150,null,true,"ns","Set up for you; overage not published"],
- ["DeskAgent","Phone Agent",125,"unlimited",0,null,true,"none","Built for you"]
+ ["AiRingDesk","Essential",29,"calls",150,null,false,"ex","Messages only; any call length counts as one; 14 days free (20 calls)"],
+ ["AiRingDesk","Starter",49,"calls",300,null,false,"ex","Messages and voicemail; 14 days free (20 calls)"],
+ ["AiRingDesk","Professional",149,"calls",1000,null,true,"ex","Books into Google Calendar; 14 days free (20 calls)"],
+ ["AiRingDesk","Business",349,"calls",5000,null,true,"ex","14 days free (20 calls)"]
 ];
 const $=id=>document.getElementById(id);
 function cost(p,calls,mins){const [,, m,unit,inc,rate]=p;
