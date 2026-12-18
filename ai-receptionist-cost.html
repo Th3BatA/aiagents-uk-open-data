@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK AI receptionist cost calculator (December 2026)</title>
+<meta name="description" content="Work out what an AI receptionist costs a month in the UK for your number of calls. Published prices from 9 UK providers, checked 17 December 2026.">
+<link rel="canonical" href="https://th3bata.github.io/aiagents-uk-open-data/ai-receptionist-cost.html">
+<style>
+:root{--ink:#0f172a;--muted:#475569;--blue:#2b4bff;--orange:#c2410c;--line:#e2e8f0;--bg:#fbf8f1}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 8px}p.lead{color:var(--muted);margin:0 0 22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+label{display:block;font-weight:600;margin:0 0 6px}input[type=number]{width:120px;padding:8px 10px;font:inherit;border:1px solid #cbd5e1;border-radius:8px}
+.row{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:flex-end}.chk{display:flex;gap:8px;align-items:center;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--blue)}td.cost{font-weight:700;color:var(--orange);white-space:nowrap}
+tr.best td{background:#eef2ff}.note{color:var(--muted);font-size:.85rem}a{color:var(--blue)}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>UK AI receptionist cost calculator</h1>
+<p class="lead">Type in your calls a month and see what each UK AI receptionist would cost, from the providers' own published prices (checked 17 December 2026). For the full comparison of 15 services, see <a href="https://aiagents.org.uk/ai-receptionist-uk/">the AI receptionist UK guide on AI Agents UK</a>.</p>
+
+<div class="card">
+ <div class="row">
+  <div><label for="calls">Calls a month</label><input id="calls" type="number" min="0" max="5000" value="100"></div>
+  <div><label for="mins">Average call length (minutes)</label><input id="mins" type="number" min="0.5" max="30" step="0.5" value="2"></div>
+  <label class="chk"><input id="book" type="checkbox"> Must book appointments</label>
+  <label class="chk"><input id="vat" type="checkbox"> Add 20% VAT where the price excludes it</label>
+ </div>
+</div>
+
+<div class="card wrap">
+ <table>
+  <thead><tr><th>Provider</th><th>Cheapest plan for you</th><th>A month</th><th>Notes</th></tr></thead>
+  <tbody id="out"></tbody>
+ </table>
+ <p class="note">Minute-billed plans use your average call length. "Not stated" means the provider's page doesn't say whether VAT is added: ask before you sign. Plans with no published overage are only shown while your use fits inside them. Not included: Moneypenny (priced on a quote), Whoza (billed per booked job), RingCentral (needs its own phone system), BT Business (no public price) and Yell (sold with marketing). Their details are in the <a href="https://aiagents.org.uk/ai-receptionist-uk/#compared">15-service comparison table</a>.</p>
+</div>
+
+<div class="card">
+ <p style="margin:0">Data: <a href="data/uk-ai-receptionist-prices.csv">uk-ai-receptionist-prices.csv</a> in this repository, one row per plan with its source page and the date checked. Prices change often, so check the provider before you buy. Need the wider picture? <a href="https://aiagents.org.uk/uk-ai-price-tracker/">UK AI subscription prices</a> covers 33 other AI plans. Made by <a href="https://aiagents.org.uk/author/annie/">Annie Vane</a>, AI Agents UK. Spotted an error? Email annie@brands3.xyz.</p>
+</div>
+</main>
+<script>
+// [name, plan, monthly, unit('calls'|'minutes'|'unlimited'|'payg'), included, overageRate|null, books, vat('ex'|'none'|'ns'), note]
+const P=[
+ ["IONOS","Flex",39,"calls",30,0.49,false,"ex","1 month free"],
+ ["IONOS","Flex Pro",69,"calls",100,0.39,true,"ex","1 month free"],
+ ["IONOS","Unlimited",99,"unlimited",0,null,true,"ex","1 month free"],
+ ["Fasthosts","Lite",39,"calls",30,0.49,false,"ex","1 month free; same tiers as IONOS"],
+ ["Fasthosts","Plus",69,"calls",100,0.39,true,"ex","1 month free; same tiers as IONOS"],
+ ["Fasthosts","Unlimited",99,"unlimited",0,null,true,"ex","1 month free; same tiers as IONOS"],
+ ["Hey Jodie","Basic",49,"unlimited",0,null,false,"ex","Messages only; 7 days free, no card"],
+ ["Hey Jodie","Professional",99,"unlimited",0,null,true,"ex","7 days free, no card"],
+ ["Answer.co.uk","Lite",10,"calls",0,0.85,false,"ns","£25 deposit to open the account"],
+ ["Answer.co.uk","Starter",30,"calls",40,0.85,false,"ns",""],
+ ["Answer.co.uk","Growth",100,"calls",150,0.85,false,"ns",""],
+ ["Answer.co.uk","Plus",300,"calls",500,0.85,true,"ns","Booking from this plan"],
+ ["Answer.co.uk","Advanced",500,"calls",900,0.85,true,"ns",""],
+ ["Cyberstaff","Starter",30,"minutes",100,0.30,true,"ns","7 days free, no card"],
+ ["Cyberstaff","Growth",60,"minutes",240,0.25,true,"ns","7 days free, no card"],
+ ["Cyberstaff","Scale",120,"minutes",600,0.20,true,"ns","7 days free, no card"],
+ ["Ringmere","Starter",49,"minutes",150,0.25,true,"ex","7 days free"],
+ ["Ringmere","Growth",99,"minutes",240,0.25,true,"ex","7 days free; minutes shared with chat"],
+ ["Ringmere","Pro",249,"minutes",700,0.20,true,"ex","7 days free; minutes shared with chat"],
+ ["Voco","Pay as you go",0,"minutes",0,0.40,true,"ns","Billed by the second; no monthly fee"],
+ ["Team-Connect","Lite",19.99,"minutes",30,null,true,"ns","AI minutes; booking plan not stated"],
+ ["Team-Connect","Pro",79.99,"minutes",250,null,true,"ns","AI minutes; booking plan not stated"],
+ ["Team-Connect","Enterprise",199.99,"minutes",750,null,true,"ns","AI minutes; booking plan not stated"],
+ ["ARROW","Starter",99,"minutes",150,null,true,"ns","Set up for you; overage not published"],
+ ["DeskAgent","Phone Agent",125,"unlimited",0,null,true,"none","No VAT to add; built for you"]
+];
+const $=id=>document.getElementById(id);
+function cost(p,calls,mins){const [,, m,unit,inc,rate]=p;
+ if(unit==="unlimited")return m;
+ const use=unit==="calls"?calls:calls*mins;
+ if(use<=inc)return m; if(rate===null)return null; return m+(use-inc)*rate;}
+function gbp(v){return "£"+(Math.round(v*100)/100).toFixed(2).replace(/\.00$/,"")}
+function run(){const calls=Math.max(0,+$("calls").value||0),mins=Math.max(0.5,+$("mins").value||2),book=$("book").checked,vat=$("vat").checked;
+ const best={};
+ for(const p of P){ if(book&&!p[6])continue; let c=cost(p,calls,mins); if(c===null)continue; if(vat&&p[7]==="ex")c*=1.2;
+  if(!best[p[0]]||c<best[p[0]].c)best[p[0]]={p,c};}
+ const rows=Object.values(best).sort((a,b)=>a.c-b.c);
+ const min=rows.length?rows[0].c:0;
+ $("out").innerHTML=rows.map(({p,c})=>`<tr class="${c===min?"best":""}"><td>${p[0]}</td><td>${p[1]}</td><td class="cost">${gbp(c)}</td><td class="note">${p[7]==="ex"?(vat?"Includes VAT. ":"Plus VAT. "):p[7]==="none"?"No VAT to add. ":"VAT not stated. "}${p[8]}</td></tr>`).join("")||`<tr><td colspan="4">No published plan fits. Try fewer calls or untick booking.</td></tr>`;}
+["calls","mins","book","vat"].forEach(id=>$(id).addEventListener("input",run));run();
+</script>
+</body>
+</html>
