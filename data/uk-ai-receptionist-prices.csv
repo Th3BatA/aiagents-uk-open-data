@@ -1,0 +1,34 @@
+provider,plan,price_gbp_month,included,overage,books_appointments,vat_basis,free_trial,source_url,checked
+IONOS,Flex,39,30 calls,£0.49 a call,No,excludes VAT,1 month free,https://www.ionos.co.uk/momentum/ai-receptionist,2026-12-17
+IONOS,Flex Pro,69,100 calls,£0.39 a call,Yes,excludes VAT,1 month free,https://www.ionos.co.uk/momentum/ai-receptionist,2026-12-17
+IONOS,Unlimited,99,unlimited calls,,Yes,excludes VAT,1 month free,https://www.ionos.co.uk/momentum/ai-receptionist,2026-12-17
+Fasthosts,Lite,39,30 calls,£0.49 a call,No,excludes VAT,1 month free,https://www.fasthosts.co.uk/spark/ai-receptionist,2026-12-17
+Fasthosts,Plus,69,100 calls,£0.39 a call,Yes,excludes VAT,1 month free,https://www.fasthosts.co.uk/spark/ai-receptionist,2026-12-17
+Fasthosts,Unlimited,99,unlimited calls,,Yes,excludes VAT,1 month free,https://www.fasthosts.co.uk/spark/ai-receptionist,2026-12-17
+Hey Jodie,Basic,49,unlimited minutes,,No,excludes VAT,7 days no card,https://heyjodie.com/en-gb/pricing,2026-12-17
+Hey Jodie,Professional,99,unlimited minutes,,Yes,excludes VAT,7 days no card,https://heyjodie.com/en-gb/pricing,2026-12-17
+Hey Jodie,Premium,199,unlimited minutes,,Yes,excludes VAT,7 days no card,https://heyjodie.com/en-gb/pricing,2026-12-17
+Moneypenny,AI Receptionist,49,quoted,,Yes,not stated,demo lines,https://www.moneypenny.com/uk/ai-receptionist,2026-12-17
+Answer.co.uk,Lite,10,none (pay per call),£0.85 a call,No,not stated,£25 deposit,https://www.answer.co.uk/ai-virtual-receptionist-service/,2026-12-17
+Answer.co.uk,Starter,30,40 calls,£0.85 a call,No,not stated,,https://www.answer.co.uk/ai-virtual-receptionist-service/,2026-12-17
+Answer.co.uk,Growth,100,150 calls,£0.85 a call,No,not stated,,https://www.answer.co.uk/ai-virtual-receptionist-service/,2026-12-17
+Answer.co.uk,Plus,300,500 calls,£0.85 a call,Yes,not stated,,https://www.answer.co.uk/ai-virtual-receptionist-service/,2026-12-17
+Answer.co.uk,Advanced,500,900 calls,£0.85 a call,Yes,not stated,,https://www.answer.co.uk/ai-virtual-receptionist-service/,2026-12-17
+Cyberstaff,Starter,30,100 minutes,£0.30 a minute,Yes,not stated,7 days no card,https://cyberstaff.com/pricing,2026-12-17
+Cyberstaff,Growth,60,240 minutes,£0.25 a minute,Yes,not stated,7 days no card,https://cyberstaff.com/pricing,2026-12-17
+Cyberstaff,Scale,120,600 minutes,£0.20 a minute,Yes,not stated,7 days no card,https://cyberstaff.com/pricing,2026-12-17
+Ringmere,Starter,49,150 minutes,£0.25 a minute,Yes,excludes VAT,7 days,https://ringmere.co.uk/,2026-12-17
+Ringmere,Growth,99,240 minutes (calls and chat),£0.25 a minute,Yes,excludes VAT,7 days,https://ringmere.co.uk/,2026-12-17
+Ringmere,Pro,249,700 minutes (calls and chat),£0.20 a minute,Yes,excludes VAT,7 days,https://ringmere.co.uk/,2026-12-17
+Team-Connect,Lite,19.99,30 AI minutes,,Yes (plan not stated),not stated,none,https://team-connect.co.uk/ai-receptionist-uk,2026-12-17
+Team-Connect,Pro,79.99,250 AI minutes,,Yes (plan not stated),not stated,none,https://team-connect.co.uk/ai-receptionist-uk,2026-12-17
+Team-Connect,Enterprise,199.99,750 AI minutes,,Yes (plan not stated),not stated,none,https://team-connect.co.uk/ai-receptionist-uk,2026-12-17
+Whoza,Starter,59,10 booked jobs and 100 minutes,£4.50 a job; £0.40 a minute,Yes,no VAT charged,7 days,https://whoza.ai/pricing,2026-12-17
+Whoza,Growth,125,20 booked jobs and 300 minutes,£3.25 a job; £0.40 a minute,Yes,no VAT charged,,https://whoza.ai/pricing,2026-12-17
+Whoza,Pro,230,40 booked jobs and 700 minutes,£2.75 a job; £0.40 a minute,Yes,no VAT charged,,https://whoza.ai/pricing,2026-12-17
+ARROW,Starter,99,150 minutes,not published,Yes,not stated,test line,https://aiphonecalls.co.uk/,2026-12-17
+Voco,Pay as you go,0,none,£0.40 a minute,Yes,not stated,demo line,https://vocohq.co.uk/,2026-12-17
+DeskAgent,Phone Agent,125,unlimited inbound calls,,Yes,no VAT to add,£500 3-month pilot (all agents),https://deskagent.uk/,2026-12-17
+RingCentral,AI Receptionist add-on,32,100 minutes,£0.40 a minute (checked 2026-12-08),Yes,not stated,not stated,https://www.ringcentral.com/pricing/uk/ai-receptionist,2026-12-17
+BT Business,AI Receptionist,,100- or 300-minute packages,,not stated,not stated,free demo,https://business.bt.com/calling-messaging-tools/contact-centres/ai-receptionist/,2026-12-17
+Yell,AI Receptionist,299,part of Yell marketing package,,No,excludes VAT,not stated,https://business.yell.com/features/ai-receptionist/,2026-12-17
