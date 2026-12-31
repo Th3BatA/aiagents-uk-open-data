@@ -2,15 +2,15 @@
     "dataset": "uk-ai-availability",
     "publisher": "AI Agents UK (aiagents.org.uk)",
     "page": "https://aiagents.org.uk/ai-agents-uk-availability/",
-    "file_updated": "2026-12-15",
+    "file_updated": "2026-12-31",
     "rows": [
         {
             "id": "AVAIL-01",
             "agent": "ChatGPT and ChatGPT Work",
             "maker": "OpenAI",
             "uk_status": "Available",
-            "uk_catch_or_detail": "Public publishing of Sites wasn't offered in the UK at launch",
-            "checked": "16 Oct 2026",
+            "uk_catch_or_detail": "Agent mode has been retired, so multi-step tasks now run in Work; OpenAI's Sites help page no longer names the UK as excluded",
+            "checked": "14 Dec 2026",
             "full_guide": "https://aiagents.org.uk/chatgpt-agents/"
         },
         {
@@ -18,8 +18,8 @@
             "agent": "OpenAI Codex",
             "maker": "OpenAI",
             "uk_status": "Available",
-            "uk_catch_or_detail": "Sites not offered here; Memories starts switched off",
-            "checked": "18 Oct 2026",
+            "uk_catch_or_detail": "Memories start switched off; OpenAI's Sites help page no longer names the UK as excluded",
+            "checked": "14 Dec 2026",
             "full_guide": "https://aiagents.org.uk/openai-codex/"
         },
         {
@@ -37,7 +37,7 @@
             "maker": "Anthropic",
             "uk_status": "Available",
             "uk_catch_or_detail": "Pro is £18 a month on the web, £20 on the App Store",
-            "checked": "29 Oct 2026",
+            "checked": "13 Dec 2026",
             "full_guide": "https://aiagents.org.uk/claude-cowork-review/"
         },
         {
@@ -81,16 +81,16 @@
             "agent": "Grok Bot",
             "maker": "SpaceXSI",
             "uk_status": "Available",
-            "uk_catch_or_detail": "Tagging @bot on X isn't available for UK or EU accounts yet",
-            "checked": "26 Oct 2026",
+            "uk_catch_or_detail": "Tagging @bot on X isn't available yet for accounts based in the UK, the EU or Australia",
+            "checked": "14 Dec 2026",
             "full_guide": "https://aiagents.org.uk/grok-bot/"
         },
         {
             "id": "AVAIL-10",
             "agent": "Perplexity Computer",
             "maker": "Perplexity",
-            "uk_status": "Available (paid plans)",
-            "uk_catch_or_detail": "Free trial turns and Amex business skills are US-only",
+            "uk_status": "Available",
+            "uk_catch_or_detail": "Free trial turns and Amex business skills are US-only (paid plans)",
             "checked": "18 Oct 2026",
             "full_guide": "https://aiagents.org.uk/perplexity-computer/"
         },
@@ -107,8 +107,8 @@
             "id": "AVAIL-12",
             "agent": "Siri AI",
             "maker": "Apple",
-            "uk_status": "Available (English)",
-            "uk_catch_or_detail": "Not on iPhone, iPad or Apple Watch in the EU; UK unaffected",
+            "uk_status": "Available",
+            "uk_catch_or_detail": "Not on iPhone, iPad or Apple Watch in the EU; UK unaffected (English)",
             "checked": "3 Dec 2026",
             "full_guide": "https://aiagents.org.uk/siri-ai/"
         },
@@ -152,8 +152,8 @@
             "id": "AVAIL-17",
             "agent": "Meta Muse Code",
             "maker": "Meta",
-            "uk_status": "Available (no country list)",
-            "uk_catch_or_detail": "Trains on your code by default",
+            "uk_status": "Available",
+            "uk_catch_or_detail": "Trains on your code by default (no country list)",
             "checked": "18 Oct 2026",
             "full_guide": "https://aiagents.org.uk/meta-muse-code/"
         },
@@ -171,17 +171,17 @@
             "agent": "Gemini agent",
             "maker": "Google",
             "uk_status": "Limited",
-            "uk_catch_or_detail": "Private preview only, though Google hasn't excluded the UK",
-            "checked": "18 Oct 2026",
+            "uk_catch_or_detail": "Business plans: a phased worldwide rollout began on 9 December 2026 and Google names no UK exclusion. The separate free personal agent launched on 14 December 2026 in the US, Canada, Australia and South Korea, not the UK",
+            "checked": "24 Dec 2026",
             "full_guide": "https://aiagents.org.uk/gemini-agent/"
         },
         {
             "id": "AVAIL-20",
             "agent": "Copilot Autopilot",
             "maker": "Microsoft",
-            "uk_status": "Limited",
-            "uk_catch_or_detail": "Private preview only, with no country list",
-            "checked": "18 Oct 2026",
+            "uk_status": "Not available",
+            "uk_catch_or_detail": "Public preview since 17 November 2026 for eligible US customers only; Microsoft says users outside the US see \"Autopilot is coming soon\"; no UK date",
+            "checked": "24 Dec 2026",
             "full_guide": "https://aiagents.org.uk/copilot-autopilot/"
         },
         {
@@ -207,8 +207,8 @@
             "agent": "Gemini Spark (tasks)",
             "maker": "Google",
             "uk_status": "Not available",
-            "uk_catch_or_detail": "Google's help page calls the feature Tasks in Gemini (previously Spark) and excludes the EEA, Nigeria, Switzerland and the UK; no UK date",
-            "checked": "3 Dec 2026",
+            "uk_catch_or_detail": "Google's help page calls the feature Tasks in Gemini (previously Spark) and excludes the EEA, Nigeria, Switzerland and the UK; free in about 190 other countries and territories since 2 December 2026; no UK date",
+            "checked": "24 Dec 2026",
             "full_guide": "https://aiagents.org.uk/gemini-spark/"
         },
         {
@@ -225,9 +225,18 @@
             "agent": "Claude Duet",
             "maker": "Anthropic",
             "uk_status": "Not available",
-            "uk_catch_or_detail": "Research-preview waitlist for Claude Pro, Max and Ultra in the US, India, Indonesia, Brazil and Japan; UK not listed",
-            "checked": "3 Dec 2026",
+            "uk_catch_or_detail": "Out of preview in 153 countries since 10 December 2026; plans billed in the UK, Switzerland and the EEA are excluded, but people there can join a waitlist",
+            "checked": "24 Dec 2026",
             "full_guide": "https://aiagents.org.uk/claude-duet/"
+        },
+        {
+            "id": "AVAIL-26",
+            "agent": "OpenAI Skydive",
+            "maker": "OpenAI",
+            "uk_status": "Limited",
+            "uk_catch_or_detail": "ChatGPT Business only: included with a Premium seat, and a free trial on a Standard seat until 2 January 2027; not on personal Pro, Plus or Go plans in the UK",
+            "checked": "24 Dec 2026",
+            "full_guide": "https://aiagents.org.uk/openai-skydive/"
         }
     ]
 }
