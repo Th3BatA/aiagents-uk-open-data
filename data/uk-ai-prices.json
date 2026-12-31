@@ -2,7 +2,7 @@
     "dataset": "uk-ai-prices",
     "publisher": "AI Agents UK (aiagents.org.uk)",
     "page": "https://aiagents.org.uk/uk-ai-price-tracker/",
-    "file_updated": "2026-12-15",
+    "file_updated": "2026-12-31",
     "rows": [
         {
             "figure_id": "PRICE-CHATGPT-GO",
@@ -142,9 +142,9 @@
             "value": "11.8",
             "unit": "GBP/month (one-year commitment)",
             "vat_note": "ex VAT",
-            "date_checked": "4 December 2026",
+            "date_checked": "22 December 2026",
             "source_url": "https://workspace.google.com/intl/en_uk/pricing",
-            "price_as_published": "£11.80 a user with a one-year commitment (£14 on flexible monthly billing); new customers get 20% off for the first 3 months (£9.44)",
+            "price_as_published": "£11.80 a user with a one-year commitment (£14 on flexible monthly billing); new customers get 30% off for the first 3 months (£8.26); it was 20% off (£9.44) on 4 December",
             "price_basis": "UK price"
         },
         {
